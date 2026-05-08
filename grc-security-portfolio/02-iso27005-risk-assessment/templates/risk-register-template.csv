@@ -1,0 +1,5 @@
+Risk ID,Asset/Process,Threat,Vulnerability,Likelihood,Impact,Risk Level,Treatment Option,Recommended Control,Owner,Review Frequency,Status
+R-001,Core Application,DDoS attack,Limited traffic filtering,High,High,High,Mitigate,DDoS protection and monitoring,Security Operations,Quarterly,Open
+R-002,Customer Data Repository,Insider threat,Excessive permissions,Medium,High,High,Mitigate,Least privilege and access reviews,IAM Owner,Quarterly,Open
+R-003,Email Platform,Phishing attack,Low user awareness,High,Medium,High,Mitigate,Awareness training and email filtering,Security Awareness Lead,Semi-Annual,Open
+R-004,Cloud Storage,Data exposure,Public access misconfiguration,Medium,High,High,Mitigate,Block public access and encryption,Cloud Security,Monthly,Open

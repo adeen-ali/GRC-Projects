@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local notes
+private-notes/
+*.tmp
+
+# Do not commit real organizational data
+raw-internship-files/
+confidential/

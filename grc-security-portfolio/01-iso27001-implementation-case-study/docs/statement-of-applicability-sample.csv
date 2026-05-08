@@ -1,0 +1,8 @@
+Control ID,Control Area,Applicable,Justification,Risk Addressed,Implementation Status,Evidence Required,Owner
+A.5.1,Information Security Policy,Yes,Required to define security direction and governance,Lack of formal security direction,Planned,Approved policy document,Security Governance
+A.9.1,Access Control,Yes,Needed to restrict access to sensitive systems,Unauthorized access,Planned,Access control matrix,IAM Owner
+A.9.4,Secure Authentication,Yes,Needed to reduce account compromise risk,Credential abuse,Planned,MFA configuration evidence,IAM Owner
+A.12.4,Logging and Monitoring,Yes,Needed for detection and investigation,Delayed incident detection,Planned,Log configuration screenshots,SOC/Monitoring Team
+A.13.1,Network Security,Yes,Needed to protect network-connected systems,DDoS and network attacks,Planned,Firewall/security group rules,Network Security
+A.16.1,Incident Management,Yes,Needed for structured response to security incidents,Poor incident response,Planned,Incident response procedure,Security Operations
+A.18.1,Compliance,Yes,Needed to meet legal and regulatory expectations,Regulatory non-compliance,Planned,Compliance mapping,GRC Team
